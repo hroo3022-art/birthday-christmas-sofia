@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#301b2b"><title>Two Celebrations, One Special Girl — Sofia</title>
+<style>
+:root{--berry:#873d58;--dark:#301b2b;--pink:#e9aebd;--cream:#fff0df;--gold:#e6c17c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#694052,#382532 48%,#201720);color:var(--cream);font-family:Georgia,serif;overflow-x:hidden}
+.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}.flake{position:absolute;top:-15px;color:#fff4eb;opacity:.7;animation:fall linear infinite}@keyframes fall{to{transform:translate(25px,110vh);opacity:.1}}
+.wrap{width:min(900px,90%);margin:auto}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:70px 20px;position:relative}.frame{position:absolute;inset:16px;border:1px solid #e6c17c66;pointer-events:none}
+.kicker,.label{font:10px Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}.hero-icons{font-size:42px;margin:25px 0}
+h1{font-weight:normal;font-size:clamp(42px,8vw,78px);line-height:1.05;margin:18px 0}h1 em{display:block;color:var(--pink);font-weight:normal}.hero p,.intro{max-width:590px;margin:0 auto;color:#e2cbd0;line-height:1.8;font-size:17px}
+.rule{height:1px;width:100px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:25px auto}
+.btn{margin-top:28px;padding:14px 24px;border:1px solid var(--gold);background:linear-gradient(135deg,#a64f6d,#69334d);color:#fff3e9;letter-spacing:.12em;font:11px Arial,sans-serif;cursor:pointer}.btn:hover{transform:translateY(-3px)}
+.tiny{margin-top:15px;color:#c9aab4;font:9px Arial,sans-serif;letter-spacing:.2em}
+section{padding:75px 0} .label{text-align:center}h2{text-align:center;font-size:clamp(30px,6vw,46px);font-weight:normal;margin:14px 0 34px}
+.celebrations{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:650px;margin:34px auto}.celebration{border:1px solid #e6c17c66;background:linear-gradient(145deg,#593448aa,#2d202b);padding:25px 14px;text-align:center}.emoji{font-size:35px}.celebration strong{display:block;font-weight:normal;font-size:19px;color:#f4c6d0;margin:10px 0 5px}.celebration span{font:10px Arial,sans-serif;letter-spacing:.14em;color:#d8bdc3}
+.gift-stage{display:grid;place-items:center;min-height:260px}.gift{width:180px;height:150px;position:relative;cursor:pointer;filter:drop-shadow(0 18px 22px #0008);transition:.35s}.gift:hover{transform:translateY(-6px)}
+.gift-base{position:absolute;bottom:0;width:180px;height:112px;background:linear-gradient(110deg,#9c405d,#612b46);border:1px solid var(--gold)}.gift-base:after{content:"";position:absolute;left:73px;width:32px;height:100%;background:linear-gradient(90deg,#bd8b52,#f4d99c,#b37c46)}
+.gift-lid{position:absolute;top:22px;left:-8px;width:196px;height:31px;background:linear-gradient(#bd6680,#813a58);border:1px solid #f0cf91;z-index:2;transform-origin:10% 100%;transition:.75s}.gift-bow{position:absolute;z-index:3;top:-14px;left:69px;font-size:45px}.gift.open .gift-lid{transform:translate(-28px,-68px) rotate(-22deg)}
+.gift-note{text-align:center;color:#d9bdc6;font-style:italic;margin-top:12px}.letter-section{display:none}
+.paper-wrap{max-width:710px;margin:auto;padding:11px;background:linear-gradient(135deg,#f1d28e,#a87555,#f6dca5);box-shadow:0 25px 70px #0009}.paper{background:#fff0df;color:#3a2630;padding:clamp(28px,6vw,58px);position:relative}.paper:after{content:"";position:absolute;inset:12px;border:1px solid #d7b58d;pointer-events:none}
+.paper .to{font-style:italic;color:#80516a}.paper h3{font-size:28px;font-weight:normal;color:#873d58;margin:23px 0}.paper p{font-size:16px;line-height:1.85;white-space:pre-line}.signature{font-size:23px;font-style:italic;color:#873d58;margin-top:25px}
+.final-note{max-width:620px;margin:auto;text-align:center;padding:32px 20px;border:1px solid #e6c17c66;background:#2d202b}.final-note .big{font-size:34px}.final-note p{line-height:1.8;color:#e1cbd0}
+footer{text-align:center;padding:45px 20px 60px;color:#c09eaa;font:9px Arial,sans-serif;letter-spacing:.22em}
+@media(max-width:540px){.frame{inset:9px}.celebrations{gap:9px}.celebration{padding:20px 8px}.paper p{font-size:15px}section{padding:60px 0}}
+</style></head><body>
+<div class="snow" id="snow"></div>
+<header class="hero"><div class="frame"></div><div class="wrap">
+<div class="kicker">A birthday wish wrapped in Christmas magic</div><div class="hero-icons">🎂 ✧ 🎄</div>
+<h1>Two Celebrations,<em>One Special Girl</em><span style="display:block;font-size:.48em;letter-spacing:.12em;color:var(--gold);margin-top:14px">— SOFIA —</span></h1>
+<div class="rule"></div><p>One special day, one festive season, and a little surprise made just for you.</p>
+<button class="btn" onclick="document.getElementById('gift-section').scrollIntoView({behavior:'smooth'})">OPEN YOUR SURPRISE</button>
+<div class="tiny">FROM YOUR FAVORITE TROUBLEMAKER · PABLO ESCOBAR</div></div></header>
+<section><div class="wrap"><div class="label">A double celebration</div><h2>For the birthday girl and the Christmas girl</h2>
+<p class="intro">December 24 deserves its own spotlight. So here's a little something to celebrate both your birthday and the Christmas season.</p>
+<div class="celebrations"><div class="celebration"><div class="emoji">🎂</div><strong>Happy Birthday!</strong><span>DECEMBER 24</span></div><div class="celebration"><div class="emoji">🎄</div><strong>Merry Christmas!</strong><span>WITH LOVE</span></div></div></div></section>
+<section id="gift-section"><div class="wrap"><div class="label">A little something for you</div><h2>Go on, open it, Bae.</h2><div class="gift-stage"><div>
+<div class="gift" id="gift" role="button" tabindex="0" aria-label="Open Sofia's gift"><div class="gift-lid"></div><div class="gift-bow">🎀</div><div class="gift-base"></div></div>
+<div class="gift-note" id="gift-note">Tap the gift. Don't be shy. HAHAHA!</div></div></div></div></section>
+<section class="letter-section" id="letter-section"><div class="wrap"><div class="label">A letter from Pablo</div><h2>For you, Sofia. ♡</h2>
+<article class="paper-wrap"><div class="paper"><div class="to">To my favorite person to annoy,</div><h3>Happy Birthday &amp; Merry Christmas, Bae! 🎂🎄❤️</h3>
+<p>First of all, congratulations dahil may bago ka na namang taong kailangan tiisin ang kakulitan mo. HAHAHAHA!
+
+Honestly, I'm glad our paths crossed. We haven't known each other for that long, but somehow, you've become someone I enjoy talking to and spending time with.
+
+It's funny how we're supposed to be lovers, pero minsan parang dalawang tropang walang matinong usapan. We joke around, tease each other, and act like best friends most of the time.
+
+Honestly, that's one of the things I enjoy about us. I like how I can be myself around you without having to pretend to be someone else. I hope we never lose that connection, where we can laugh at random things, share stories, and enjoy even the simplest moments together.
+
+I know there's still a lot for us to discover about each other, and I'm looking forward to every bit of it. We don't have to rush anything. Let's enjoy what we have, learn more about each other, and create memories worth looking back on.
+
+For your birthday and Christmas, I wish you good health, genuine happiness, peace of mind, and all the beautiful things you deserve. I hope you achieve the things you've been dreaming of, overcome the challenges that come your way, and never forget how special you are.
+
+And don't worry, I'll still be here to annoy you, make random jokes, and act like your personal best friend even though I'm technically your boyfriend. HAHAHAHA!
+
+Thank you for becoming part of my days, Bae. I'm glad I met you, and I'm excited for the moments we have yet to share.
+
+Happy Birthday and Merry Christmas, Sofia!
+
+I hope this little gift makes you smile.
+
+I love you, Bae! ❤️</p>
+<div class="signature">From your favorite troublemaker,<br>Pablo Escobar 🌌❤️</div></div></article></div></section>
+<section><div class="wrap"><div class="final-note"><div class="big">🎁 ❤️ 🎄</div><div class="label">One last thing</div><h2 style="margin-bottom:12px">Keep smiling, Bae.</h2><p>Enjoy your day, enjoy your Christmas, and please don't forget to save some of that sweetness for your favorite makulit. HAHAHAHA!</p><div style="color:var(--gold);font-style:italic">With love, Pablo ♡</div></div></div></section>
+<footer>MADE WITH LOVE, A LITTLE CHAOS &amp; CHRISTMAS MAGIC · FOR SOFIA</footer>
+<script>
+const snow=document.getElementById('snow');for(let i=0;i<38;i++){const f=document.createElement('span');f.className='flake';f.textContent=Math.random()>.5?'❄':'✧';f.style.left=Math.random()*100+'%';f.style.animationDuration=(8+Math.random()*12)+'s';f.style.animationDelay=(-Math.random()*18)+'s';f.style.fontSize=(8+Math.random()*12)+'px';snow.appendChild(f)}
+const gift=document.getElementById('gift');function openGift(){if(gift.classList.contains('open'))return;gift.classList.add('open');document.getElementById('gift-note').textContent='A little message from your Pablo ♡';setTimeout(()=>{document.getElementById('letter-section').style.display='block';document.getElementById('letter-section').scrollIntoView({behavior:'smooth'});},650)}
+gift.addEventListener('click',openGift);gift.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openGift()}});
+</script></body></html>
